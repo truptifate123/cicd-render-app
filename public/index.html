@@ -4,265 +4,253 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>DevOps Control Center</title>
+    <title>CyberPath | Cybersecurity Learning</title>
 
     <link rel="stylesheet" href="style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-
 <body>
 
-<div class="background-glow"></div>
+<div class="app">
 
-<aside class="sidebar">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <span>Cyber<span>Path</span></span>
+        </div>
 
-    <div class="logo">
-        <i class="fa-solid fa-cubes"></i>
-        <span>Dev<span class="purple">Flow</span></span>
-    </div>
+        <div class="sidebar-label">LEARNING SPACE</div>
 
-    <p class="menu-label">WORKSPACE</p>
+        <a href="#dashboard" class="nav-link active">
+            <i class="fa-solid fa-house"></i> Dashboard
+        </a>
+        <a href="#roadmap" class="nav-link">
+            <i class="fa-solid fa-route"></i> My Roadmap
+        </a>
+        <a href="#tracks" class="nav-link">
+            <i class="fa-solid fa-layer-group"></i> Learning Tracks
+        </a>
+        <a href="#resources" class="nav-link">
+            <i class="fa-solid fa-book-open"></i> Resources
+        </a>
 
-    <a class="nav active" href="#overview">
-        <i class="fa-solid fa-chart-pie"></i> Overview
-    </a>
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <strong>Learn every day.</strong>
+                <p>Small steps today. Strong skills tomorrow.</p>
+            </div>
+            <div class="sidebar-footer">CYBERPATH STUDENT EDITION</div>
+        </div>
+    </aside>
 
-    <a class="nav" href="#pipeline">
-        <i class="fa-solid fa-code-branch"></i> CI/CD Pipeline
-    </a>
+    <main class="main">
 
-    <a class="nav" href="#technology">
-        <i class="fa-solid fa-layer-group"></i> Technologies
-    </a>
-
-    <a class="nav" href="#activity">
-        <i class="fa-solid fa-clock-rotate-left"></i> Activity
-    </a>
-
-    <div class="sidebar-bottom">
-        <div class="profile">
-            <div class="avatar">DF</div>
+        <header class="topbar">
             <div>
-                <strong>DevOps Project</strong>
-                <small>Production Workspace</small>
+                <div class="breadcrumb">Learning Space / Dashboard</div>
+                <h1>Student Dashboard</h1>
             </div>
-        </div>
-    </div>
-
-</aside>
-
-
-<main class="main-content" id="overview">
-
-    <header class="topbar">
-        <div>
-            <p class="breadcrumb">Workspace / Overview</p>
-            <h1>DevOps Dashboard</h1>
-        </div>
-
-        <div class="top-actions">
-            <span class="live-indicator">
-                <span class="dot"></span> LIVE SYSTEM
-            </span>
-            <div class="avatar">DF</div>
-        </div>
-    </header>
-
-
-    <section class="welcome">
-        <div>
-            <span class="eyebrow">YOUR DEPLOYMENT WORKSPACE</span>
-            <h2>Build. Deploy. <span>Scale.</span></h2>
-            <p>Monitor your CI/CD workflow and manage your deployment journey in one place.</p>
-
-            <a href="#pipeline" class="primary-btn">
-                Explore Pipeline <i class="fa-solid fa-arrow-right"></i>
-            </a>
-        </div>
-
-        <div class="hero-icon">
-            <i class="fa-solid fa-rocket"></i>
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-        </div>
-    </section>
-
-
-    <section class="stats">
-
-        <div class="stat-card">
-            <div class="stat-icon purple-bg">
-                <i class="fa-solid fa-code-branch"></i>
+            <div class="top-right">
+                <span class="live"><span></span> YOUR LEARNING JOURNEY</span>
+                <div class="user-avatar"><i class="fa-solid fa-user-graduate"></i></div>
             </div>
-            <p>CI/CD Platform</p>
-            <h3>GitHub Actions</h3>
-            <small>Automated workflow</small>
-        </div>
+        </header>
 
-        <div class="stat-card">
-            <div class="stat-icon green-bg">
-                <i class="fa-solid fa-cloud-arrow-up"></i>
+        <section class="hero" id="dashboard">
+            <div class="hero-content">
+                <span class="tag"><i class="fa-solid fa-shield"></i> CYBERSECURITY LEARNING PATH</span>
+                <h2>Build your future<br>in <span>Cybersecurity.</span></h2>
+                <p>
+                    Your personal roadmap to becoming a cybersecurity professional.
+                    Learn concepts, practice skills and track your progress every day.
+                </p>
+                <a href="#roadmap" class="primary-btn">
+                    Start Learning <i class="fa-solid fa-arrow-right"></i>
+                </a>
             </div>
-            <p>Deployment Platform</p>
-            <h3>Render</h3>
-            <small>Cloud hosting</small>
-        </div>
-
-        <div class="stat-card">
-            <div class="stat-icon blue-bg">
-                <i class="fa-solid fa-server"></i>
+            <div class="hero-art">
+                <div class="shield-circle">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <span class="floating-icon one"><i class="fa-solid fa-lock"></i></span>
+                <span class="floating-icon two"><i class="fa-solid fa-terminal"></i></span>
+                <span class="floating-icon three"><i class="fa-solid fa-network-wired"></i></span>
             </div>
-            <p>Application</p>
-            <h3>Node.js + Express</h3>
-            <small>Backend environment</small>
-        </div>
+        </section>
 
-        <div class="stat-card">
-            <div class="stat-icon orange-bg">
-                <i class="fa-solid fa-heart-pulse"></i>
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon purple"><i class="fa-solid fa-calendar-day"></i></div>
+                <div><small>Current Day</small><h3 id="current-day">Day 1 / 30</h3></div>
             </div>
-            <p>Server Health</p>
-            <h3 id="health-status">Checking...</h3>
-            <small id="health-message">Connecting to server</small>
-        </div>
+            <div class="stat-card">
+                <div class="stat-icon green"><i class="fa-solid fa-circle-check"></i></div>
+                <div><small>Completed Tasks</small><h3 id="completed-tasks">0</h3></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue"><i class="fa-solid fa-chart-line"></i></div>
+                <div><small>Roadmap Progress</small><h3 id="progress-number">0%</h3></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange"><i class="fa-solid fa-fire"></i></div>
+                <div><small>Learning Streak</small><h3 id="streak-number">0 days</h3></div>
+            </div>
+        </section>
 
-    </section>
-
-
-    <section class="content-grid" id="pipeline">
-
-        <div class="panel pipeline-panel">
-
-            <div class="panel-heading">
+        <section class="section" id="roadmap">
+            <div class="section-heading">
                 <div>
-                    <span class="eyebrow">AUTOMATION</span>
-                    <h3>CI/CD Pipeline</h3>
+                    <span class="eyebrow">YOUR DAILY PLAN</span>
+                    <h2>Today's Learning</h2>
+                    <p>Follow your daily tasks and build your cybersecurity foundation.</p>
                 </div>
-                <span class="status-badge">Workflow</span>
+                <span class="day-badge" id="day-badge">DAY 1</span>
             </div>
 
-            <div class="pipeline">
+            <div class="learning-layout">
+                <div class="today-card">
+                    <div class="topic-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <span class="eyebrow">TODAY'S TOPIC</span>
+                    <h3 id="topic-title">Introduction to Cybersecurity</h3>
+                    <p id="topic-description">Understand the fundamentals of cybersecurity and why digital protection matters.</p>
 
-                <div class="pipeline-step">
-                    <div class="step-icon purple-bg">
-                        <i class="fa-brands fa-github"></i>
+                    <div class="topic-meta">
+                        <span><i class="fa-regular fa-clock"></i> 2–3 hours</span>
+                        <span><i class="fa-solid fa-signal"></i> Beginner</span>
                     </div>
-                    <div>
-                        <strong>Code Push</strong>
-                        <small>Developer pushes code to GitHub</small>
+
+                    <div class="task-heading">
+                        <strong>Today's Tasks</strong>
+                        <span id="task-count">0 / 4 completed</span>
                     </div>
-                    <i class="fa-solid fa-circle-check success"></i>
+
+                    <div id="task-list" class="task-list"></div>
+
+                    <div class="day-actions">
+                        <button class="secondary-btn" id="previous-day"><i class="fa-solid fa-arrow-left"></i> Previous</button>
+                        <button class="primary-btn" id="next-day">Next Day <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
                 </div>
 
-                <div class="pipeline-line"></div>
+                <div class="progress-card">
+                    <span class="eyebrow">YOUR JOURNEY</span>
+                    <h3>Roadmap Progress</h3>
 
-                <div class="pipeline-step">
-                    <div class="step-icon blue-bg">
-                        <i class="fa-solid fa-gears"></i>
+                    <div class="progress-ring" id="progress-ring">
+                        <div>
+                            <strong id="ring-number">0%</strong>
+                            <small>Completed</small>
+                        </div>
                     </div>
-                    <div>
-                        <strong>GitHub Actions</strong>
-                        <small>Workflow executes automatically</small>
+
+                    <p class="progress-message" id="progress-message">Your journey starts today. Let's make progress!</p>
+
+                    <div class="progress-line">
+                        <div><span>Completed tasks</span><strong id="side-tasks">0</strong></div>
+                        <div class="line"><span id="progress-bar"></span></div>
                     </div>
-                    <i class="fa-solid fa-circle-check success"></i>
+
+                    <div class="goal-box">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <div><strong>30-Day Goal</strong><small>Build your cybersecurity foundation.</small></div>
+                    </div>
                 </div>
-
-                <div class="pipeline-line"></div>
-
-                <div class="pipeline-step">
-                    <div class="step-icon orange-bg">
-                        <i class="fa-solid fa-cloud"></i>
-                    </div>
-                    <div>
-                        <strong>Render Deployment</strong>
-                        <small>Application deployed to cloud</small>
-                    </div>
-                    <i class="fa-solid fa-circle-check success"></i>
-                </div>
-
             </div>
+        </section>
 
-        </div>
-
-
-        <div class="panel activity-panel" id="activity">
-
-            <div class="panel-heading">
+        <section class="section" id="tracks">
+            <div class="section-heading">
                 <div>
-                    <span class="eyebrow">SYSTEM MONITOR</span>
-                    <h3>Live Status</h3>
+                    <span class="eyebrow">SKILL DEVELOPMENT</span>
+                    <h2>Learning Tracks</h2>
+                    <p>Explore the essential areas of cybersecurity.</p>
                 </div>
-                <span class="live-indicator">
-                    <span class="dot"></span> LIVE
-                </span>
             </div>
 
-            <div class="monitor-circle">
+            <div class="track-grid">
+                <div class="track-card">
+                    <div class="track-icon purple"><i class="fa-brands fa-linux"></i></div>
+                    <h3>Linux Fundamentals</h3>
+                    <p>Commands, permissions, users and system administration.</p>
+                    <span>Days 1–5</span>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon blue"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Networking</h3>
+                    <p>TCP/IP, DNS, ports, protocols and network security.</p>
+                    <span>Days 6–10</span>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon green"><i class="fa-brands fa-python"></i></div>
+                    <h3>Python for Security</h3>
+                    <p>Programming basics and security automation.</p>
+                    <span>Days 11–15</span>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon orange"><i class="fa-solid fa-bug"></i></div>
+                    <h3>Ethical Hacking</h3>
+                    <p>Security testing, vulnerabilities and safe lab practice.</p>
+                    <span>Days 16–20</span>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon pink"><i class="fa-solid fa-eye"></i></div>
+                    <h3>SOC & Blue Team</h3>
+                    <p>Log analysis, threat detection and incident response.</p>
+                    <span>Days 21–25</span>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon cyan"><i class="fa-solid fa-cloud"></i></div>
+                    <h3>Cloud Security</h3>
+                    <p>Cloud concepts, IAM and security fundamentals.</p>
+                    <span>Days 26–30</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="resources">
+            <div class="section-heading">
                 <div>
-                    <i class="fa-solid fa-server"></i>
-                    <strong id="monitor-status">...</strong>
-                    <small>Server status</small>
+                    <span class="eyebrow">KEEP LEARNING</span>
+                    <h2>Useful Resources</h2>
+                    <p>Free resources to improve your practical knowledge.</p>
                 </div>
             </div>
 
-            <div class="monitor-info">
-                <span>Environment</span>
-                <strong>Production</strong>
+            <div class="resource-grid">
+                <a href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer" class="resource-card">
+                    <i class="fa-solid fa-flag"></i>
+                    <div><strong>TryHackMe</strong><small>Hands-on cybersecurity labs</small></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://overthewire.org/wargames/" target="_blank" rel="noopener noreferrer" class="resource-card">
+                    <i class="fa-solid fa-terminal"></i>
+                    <div><strong>OverTheWire</strong><small>Linux and security challenges</small></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://www.kali.org/docs/" target="_blank" rel="noopener noreferrer" class="resource-card">
+                    <i class="fa-brands fa-linux"></i>
+                    <div><strong>Kali Linux Docs</strong><small>Official documentation</small></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener noreferrer" class="resource-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div><strong>OWASP Top 10</strong><small>Web application security</small></div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
             </div>
+        </section>
 
-            <div class="monitor-info">
-                <span>Backend</span>
-                <strong>Node.js</strong>
-            </div>
+        <footer>
+            <span>© 2026 CyberPath Student Platform</span>
+            <span>Learn • Practice • Grow</span>
+        </footer>
 
-            <div class="monitor-info">
-                <span>Last checked</span>
-                <strong id="last-checked">--</strong>
-            </div>
-
-            <button class="refresh-btn" id="refresh-btn">
-                <i class="fa-solid fa-rotate"></i> Refresh Status
-            </button>
-
-        </div>
-
-    </section>
-
-
-    <section class="panel tech-panel" id="technology">
-
-        <div class="panel-heading">
-            <div>
-                <span class="eyebrow">TECH STACK</span>
-                <h3>Technologies Used</h3>
-            </div>
-        </div>
-
-        <div class="tech-list">
-            <div class="tech-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
-            <div class="tech-item"><i class="fa-solid fa-server"></i><span>Express.js</span></div>
-            <div class="tech-item"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
-            <div class="tech-item"><i class="fa-solid fa-gears"></i><span>GitHub Actions</span></div>
-            <div class="tech-item"><i class="fa-solid fa-cloud"></i><span>Render</span></div>
-            <div class="tech-item"><i class="fa-brands fa-html5"></i><span>HTML / CSS / JS</span></div>
-        </div>
-
-    </section>
-
-
-    <footer>
-        <span>© 2026 DevFlow Control Center</span>
-        <span>Powered by GitHub Actions & Render</span>
-    </footer>
-
-</main>
+    </main>
+</div>
 
 <script src="script.js"></script>
-
 </body>
 </html>
