@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevOps Control Center</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+
+<aside class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-cubes"></i>
+        <span>Dev<span class="purple">Flow</span></span>
+    </div>
+
+    <p class="menu-label">WORKSPACE</p>
+
+    <a class="nav active" href="#overview">
+        <i class="fa-solid fa-chart-pie"></i> Overview
+    </a>
+
+    <a class="nav" href="#pipeline">
+        <i class="fa-solid fa-code-branch"></i> CI/CD Pipeline
+    </a>
+
+    <a class="nav" href="#technology">
+        <i class="fa-solid fa-layer-group"></i> Technologies
+    </a>
+
+    <a class="nav" href="#activity">
+        <i class="fa-solid fa-clock-rotate-left"></i> Activity
+    </a>
+
+    <div class="sidebar-bottom">
+        <div class="profile">
+            <div class="avatar">DF</div>
+            <div>
+                <strong>DevOps Project</strong>
+                <small>Production Workspace</small>
+            </div>
+        </div>
+    </div>
+
+</aside>
+
+
+<main class="main-content" id="overview">
+
+    <header class="topbar">
+        <div>
+            <p class="breadcrumb">Workspace / Overview</p>
+            <h1>DevOps Dashboard</h1>
+        </div>
+
+        <div class="top-actions">
+            <span class="live-indicator">
+                <span class="dot"></span> LIVE SYSTEM
+            </span>
+            <div class="avatar">DF</div>
+        </div>
+    </header>
+
+
+    <section class="welcome">
+        <div>
+            <span class="eyebrow">YOUR DEPLOYMENT WORKSPACE</span>
+            <h2>Build. Deploy. <span>Scale.</span></h2>
+            <p>Monitor your CI/CD workflow and manage your deployment journey in one place.</p>
+
+            <a href="#pipeline" class="primary-btn">
+                Explore Pipeline <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="hero-icon">
+            <i class="fa-solid fa-rocket"></i>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+        </div>
+    </section>
+
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <div class="stat-icon purple-bg">
+                <i class="fa-solid fa-code-branch"></i>
+            </div>
+            <p>CI/CD Platform</p>
+            <h3>GitHub Actions</h3>
+            <small>Automated workflow</small>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon green-bg">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+            </div>
+            <p>Deployment Platform</p>
+            <h3>Render</h3>
+            <small>Cloud hosting</small>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon blue-bg">
+                <i class="fa-solid fa-server"></i>
+            </div>
+            <p>Application</p>
+            <h3>Node.js + Express</h3>
+            <small>Backend environment</small>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon orange-bg">
+                <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <p>Server Health</p>
+            <h3 id="health-status">Checking...</h3>
+            <small id="health-message">Connecting to server</small>
+        </div>
+
+    </section>
+
+
+    <section class="content-grid" id="pipeline">
+
+        <div class="panel pipeline-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="eyebrow">AUTOMATION</span>
+                    <h3>CI/CD Pipeline</h3>
+                </div>
+                <span class="status-badge">Workflow</span>
+            </div>
+
+            <div class="pipeline">
+
+                <div class="pipeline-step">
+                    <div class="step-icon purple-bg">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <div>
+                        <strong>Code Push</strong>
+                        <small>Developer pushes code to GitHub</small>
+                    </div>
+                    <i class="fa-solid fa-circle-check success"></i>
+                </div>
+
+                <div class="pipeline-line"></div>
+
+                <div class="pipeline-step">
+                    <div class="step-icon blue-bg">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <div>
+                        <strong>GitHub Actions</strong>
+                        <small>Workflow executes automatically</small>
+                    </div>
+                    <i class="fa-solid fa-circle-check success"></i>
+                </div>
+
+                <div class="pipeline-line"></div>
+
+                <div class="pipeline-step">
+                    <div class="step-icon orange-bg">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+                    <div>
+                        <strong>Render Deployment</strong>
+                        <small>Application deployed to cloud</small>
+                    </div>
+                    <i class="fa-solid fa-circle-check success"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="panel activity-panel" id="activity">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="eyebrow">SYSTEM MONITOR</span>
+                    <h3>Live Status</h3>
+                </div>
+                <span class="live-indicator">
+                    <span class="dot"></span> LIVE
+                </span>
+            </div>
+
+            <div class="monitor-circle">
+                <div>
+                    <i class="fa-solid fa-server"></i>
+                    <strong id="monitor-status">...</strong>
+                    <small>Server status</small>
+                </div>
+            </div>
+
+            <div class="monitor-info">
+                <span>Environment</span>
+                <strong>Production</strong>
+            </div>
+
+            <div class="monitor-info">
+                <span>Backend</span>
+                <strong>Node.js</strong>
+            </div>
+
+            <div class="monitor-info">
+                <span>Last checked</span>
+                <strong id="last-checked">--</strong>
+            </div>
+
+            <button class="refresh-btn" id="refresh-btn">
+                <i class="fa-solid fa-rotate"></i> Refresh Status
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section class="panel tech-panel" id="technology">
+
+        <div class="panel-heading">
+            <div>
+                <span class="eyebrow">TECH STACK</span>
+                <h3>Technologies Used</h3>
+            </div>
+        </div>
+
+        <div class="tech-list">
+            <div class="tech-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+            <div class="tech-item"><i class="fa-solid fa-server"></i><span>Express.js</span></div>
+            <div class="tech-item"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+            <div class="tech-item"><i class="fa-solid fa-gears"></i><span>GitHub Actions</span></div>
+            <div class="tech-item"><i class="fa-solid fa-cloud"></i><span>Render</span></div>
+            <div class="tech-item"><i class="fa-brands fa-html5"></i><span>HTML / CSS / JS</span></div>
+        </div>
+
+    </section>
+
+
+    <footer>
+        <span>© 2026 DevFlow Control Center</span>
+        <span>Powered by GitHub Actions & Render</span>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
