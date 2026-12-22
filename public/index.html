@@ -2,439 +2,244 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CyberPath | Student Learning Platform</title>
-
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberPath | Learning Hub</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
-<div class="app">
+<div class="layout">
 
-    <aside class="sidebar">
+<aside class="sidebar">
+    <div class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div>CYBER<span>PATH</span><small>LEARNING HUB</small></div>
+    </div>
 
-        <div class="brand">
-            <div class="brand-icon"><i class="fa-solid fa-shield-halved"></i></div>
-            <span>Cyber<span>Path</span></span>
+    <div class="menu-label">WORKSPACE</div>
+    <nav>
+        <a class="nav-link active" data-page="dashboard"><i class="fa-solid fa-grid-2"></i> Overview</a>
+        <a class="nav-link" data-page="roadmap"><i class="fa-solid fa-route"></i> My Roadmap</a>
+        <a class="nav-link" data-page="tracks"><i class="fa-solid fa-layer-group"></i> Skill Tracks</a>
+        <a class="nav-link" data-page="resources"><i class="fa-solid fa-book-open"></i> Resource Vault</a>
+        <a class="nav-link" data-page="progress"><i class="fa-solid fa-chart-pie"></i> My Progress</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <div class="mentor-card">
+            <div class="mentor-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h4>Daily reminder</h4>
+            <p>Small steps today. Strong security skills tomorrow.</p>
+        </div>
+        <div class="profile">
+            <div class="avatar">S</div>
+            <div><strong>Student Workspace</strong><small>Cyber Learner</small></div>
+        </div>
+    </div>
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+    <div>
+        <div class="breadcrumb">Workspace / <span id="breadcrumb">Overview</span></div>
+        <h1 id="page-title">Welcome back, Learner <span>✦</span></h1>
+    </div>
+    <div class="top-actions">
+        <div class="status"><span></span> YOUR LEARNING SPACE</div>
+        <div class="top-avatar"><i class="fa-solid fa-user"></i></div>
+    </div>
+</header>
+
+<!-- DASHBOARD -->
+<section class="page active" id="dashboard">
+
+    <div class="hero">
+        <div class="hero-content">
+            <span class="hero-tag"><i class="fa-solid fa-bolt"></i> YOUR CYBER JOURNEY STARTS HERE</span>
+            <h2>Think like a defender.<br><span>Learn like a hacker.</span></h2>
+            <p>Build your cybersecurity knowledge through structured learning, practical challenges and daily progress.</p>
+            <button class="btn-primary" onclick="showPage('roadmap')">Explore my roadmap <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="hero-graphic">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="hero-shield"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="float-icon f1"><i class="fa-solid fa-lock"></i></div>
+            <div class="float-icon f2"><i class="fa-solid fa-code"></i></div>
+            <div class="float-icon f3"><i class="fa-solid fa-network-wired"></i></div>
+        </div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-top"><span>ROADMAP DAY</span><i class="fa-regular fa-calendar"></i></div>
+            <h2 id="current-day">1 / 30</h2><small>Your current learning day</small>
+        </div>
+        <div class="stat-card">
+            <div class="stat-top"><span>TASKS DONE</span><i class="fa-solid fa-check-double"></i></div>
+            <h2 id="completed-tasks">0</h2><small>Tasks successfully completed</small>
+        </div>
+        <div class="stat-card">
+            <div class="stat-top"><span>COMPLETION</span><i class="fa-solid fa-chart-line"></i></div>
+            <h2 id="progress-number">0%</h2><small>Your overall progress</small>
+        </div>
+        <div class="stat-card">
+            <div class="stat-top"><span>DAY STREAK</span><i class="fa-solid fa-fire"></i></div>
+            <h2 id="streak-number">0</h2><small>Consecutive days completed</small>
+        </div>
+    </div>
+
+    <div class="section-heading">
+        <div><span class="overline">YOUR NEXT MOVE</span><h2>Choose your direction</h2></div>
+    </div>
+
+    <div class="action-grid">
+        <div class="action-card" onclick="showPage('roadmap')">
+            <div class="action-icon violet"><i class="fa-solid fa-map-location-dot"></i></div>
+            <h3>Daily Roadmap</h3><p>Follow your structured 30-day learning journey.</p>
+            <span>Start learning <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="action-card" onclick="showPage('tracks')">
+            <div class="action-icon cyan"><i class="fa-solid fa-microchip"></i></div>
+            <h3>Explore Skills</h3><p>Discover the important domains of cybersecurity.</p>
+            <span>Explore tracks <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="action-card" onclick="showPage('resources')">
+            <div class="action-icon green"><i class="fa-solid fa-book"></i></div>
+            <h3>Resource Vault</h3><p>Find documentation, tools and hands-on labs.</p>
+            <span>Open library <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+    </div>
+
+    <div class="bottom-note"><i class="fa-solid fa-terminal"></i><span><strong>CyberPath principle:</strong> Learn it. Practise it. Understand it. Repeat.</span></div>
+</section>
+
+<!-- ROADMAP -->
+<section class="page" id="roadmap">
+    <div class="page-intro">
+        <span class="overline">YOUR LEARNING MISSION</span>
+        <h2>30-Day Cybersecurity Roadmap</h2>
+        <p>Complete the daily challenges and unlock your next learning day.</p>
+    </div>
+
+    <div class="roadmap-layout">
+        <div class="lesson-panel">
+            <div class="lesson-top">
+                <span class="day-label" id="day-badge">DAY 01</span>
+                <span class="difficulty"><i class="fa-solid fa-signal"></i> Beginner level</span>
+            </div>
+            <div class="lesson-symbol"><i class="fa-solid fa-user-shield"></i></div>
+            <span class="overline">TODAY'S MISSION</span>
+            <h2 id="topic-title">Introduction to Cybersecurity</h2>
+            <p id="topic-description">Understand the fundamentals of cybersecurity.</p>
+
+            <div class="lesson-divider"></div>
+            <div class="task-heading"><h3>Mission checklist</h3><span id="task-count">0 / 4 completed</span></div>
+            <div id="task-list" class="task-list"></div>
+
+            <div class="lesson-actions">
+                <button class="btn-secondary" id="previous-day"><i class="fa-solid fa-arrow-left"></i> Previous</button>
+                <button class="btn-primary" id="next-day">Next mission <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
         </div>
 
-        <div class="sidebar-label">MAIN MENU</div>
-
-        <a href="#" class="nav-link active" data-page="dashboard">
-            <i class="fa-solid fa-house"></i> Dashboard
-        </a>
-
-        <a href="#" class="nav-link" data-page="roadmap">
-            <i class="fa-solid fa-route"></i> My Roadmap
-        </a>
-
-        <a href="#" class="nav-link" data-page="tracks">
-            <i class="fa-solid fa-layer-group"></i> Learning Tracks
-        </a>
-
-        <a href="#" class="nav-link" data-page="resources">
-            <i class="fa-solid fa-book-open"></i> Resources
-        </a>
-
-        <a href="#" class="nav-link" data-page="progress">
-            <i class="fa-solid fa-chart-line"></i> My Progress
-        </a>
-
-        <div class="sidebar-bottom">
-            <div class="help-card">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <strong>Keep learning!</strong>
-                <p>One step every day brings you closer to your goal.</p>
+        <div class="journey-panel">
+            <span class="overline">YOUR PROGRESS</span>
+            <h3>Mission status</h3>
+            <div class="progress-ring" id="progress-ring">
+                <div><strong id="ring-number">0%</strong><small>Completed</small></div>
             </div>
-            <div class="sidebar-footer">CYBERPATH STUDENT EDITION</div>
+            <p id="progress-message">Your journey starts today!</p>
+            <div class="mini-stat"><span>Tasks completed</span><strong id="side-tasks">0</strong></div>
+            <div class="mini-stat"><span>Learning streak</span><strong id="roadmap-streak">0 days</strong></div>
+            <div class="mini-bar"><div id="progress-bar"></div></div>
+            <div class="goal-box"><i class="fa-solid fa-bullseye"></i><div><strong>Final destination</strong><small>Build a strong cybersecurity foundation.</small></div></div>
         </div>
-
-    </aside>
-
-
-    <main class="main">
-
-        <header class="topbar">
-            <div>
-                <div class="breadcrumb">CyberPath / <span id="page-breadcrumb">Dashboard</span></div>
-                <h1 id="page-title">Dashboard</h1>
-            </div>
-
-            <div class="top-right">
-                <span class="live"><span></span> LEARNING MODE</span>
-                <div class="user-avatar"><i class="fa-solid fa-user-graduate"></i></div>
-            </div>
-        </header>
-
-
-        <!-- DASHBOARD PAGE -->
-        <section class="page-view active" id="page-dashboard">
-
-            <div class="hero">
-                <div class="hero-content">
-                    <span class="tag"><i class="fa-solid fa-shield"></i> YOUR CYBERSECURITY JOURNEY</span>
-
-                    <h2>Become the next<br><span>Cyber Defender.</span></h2>
-
-                    <p>
-                        Learn cybersecurity from the basics to advanced concepts.
-                        Follow your roadmap, practice daily and build real-world skills.
-                    </p>
-
-                    <button class="primary-btn" onclick="showPage('roadmap')">
-                        Continue Learning <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </div>
-
-                <div class="hero-art">
-                    <div class="shield-circle"><i class="fa-solid fa-shield-halved"></i></div>
-                    <span class="floating-icon one"><i class="fa-solid fa-lock"></i></span>
-                    <span class="floating-icon two"><i class="fa-solid fa-terminal"></i></span>
-                    <span class="floating-icon three"><i class="fa-solid fa-network-wired"></i></span>
-                </div>
-            </div>
-
-            <div class="stats">
-                <div class="stat-card">
-                    <div class="stat-icon purple"><i class="fa-solid fa-calendar-day"></i></div>
-                    <div><small>Current Day</small><h3 id="current-day">Day 1 / 30</h3></div>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-icon green"><i class="fa-solid fa-circle-check"></i></div>
-                    <div><small>Completed Tasks</small><h3 id="completed-tasks">0</h3></div>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-icon blue"><i class="fa-solid fa-chart-line"></i></div>
-                    <div><small>Roadmap Progress</small><h3 id="progress-number">0%</h3></div>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-icon orange"><i class="fa-solid fa-fire"></i></div>
-                    <div><small>Learning Streak</small><h3 id="streak-number">0 days</h3></div>
-                </div>
-            </div>
-
-            <div class="section-heading">
-                <div>
-                    <span class="eyebrow">START WHERE YOU LEFT OFF</span>
-                    <h2>Continue your journey</h2>
-                    <p>Your daily cybersecurity learning plan is waiting.</p>
-                </div>
-            </div>
-
-            <div class="quick-grid">
-                <div class="quick-card" onclick="showPage('roadmap')">
-                    <div class="quick-icon purple"><i class="fa-solid fa-map"></i></div>
-                    <h3>Daily Roadmap</h3>
-                    <p>Complete your daily cybersecurity tasks.</p>
-                    <span>Explore roadmap <i class="fa-solid fa-arrow-right"></i></span>
-                </div>
-
-                <div class="quick-card" onclick="showPage('tracks')">
-                    <div class="quick-icon blue"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <h3>Explore Skills</h3>
-                    <p>Discover essential cybersecurity learning tracks.</p>
-                    <span>View learning tracks <i class="fa-solid fa-arrow-right"></i></span>
-                </div>
-
-                <div class="quick-card" onclick="showPage('resources')">
-                    <div class="quick-icon green"><i class="fa-solid fa-book"></i></div>
-                    <h3>Study Resources</h3>
-                    <p>Find useful documentation and practical labs.</p>
-                    <span>Browse resources <i class="fa-solid fa-arrow-right"></i></span>
-                </div>
-            </div>
-
-        </section>
-
-
-        <!-- ROADMAP PAGE -->
-        <section class="page-view" id="page-roadmap">
-
-            <div class="section-heading">
-                <div>
-                    <span class="eyebrow">YOUR DAILY PLAN</span>
-                    <h2>30-Day Cybersecurity Roadmap</h2>
-                    <p>Learn step by step. Complete tasks to unlock your next day.</p>
-                </div>
-                <span class="day-badge" id="day-badge">DAY 1</span>
-            </div>
-
-            <div class="learning-layout">
-
-                <div class="today-card">
-
-                    <div class="topic-icon"><i class="fa-solid fa-terminal"></i></div>
-
-                    <span class="eyebrow">TODAY'S TOPIC</span>
-                    <h3 id="topic-title">Introduction to Cybersecurity</h3>
-                    <p id="topic-description">Understand cybersecurity fundamentals.</p>
-
-                    <div class="topic-meta">
-                        <span><i class="fa-regular fa-clock"></i> 2–3 hours</span>
-                        <span><i class="fa-solid fa-signal"></i> Beginner</span>
-                    </div>
-
-                    <div class="task-heading">
-                        <strong>Today's Tasks</strong>
-                        <span id="task-count">0 / 4 completed</span>
-                    </div>
-
-                    <div id="task-list" class="task-list"></div>
-
-                    <div class="day-actions">
-                        <button class="secondary-btn" id="previous-day">
-                            <i class="fa-solid fa-arrow-left"></i> Previous
-                        </button>
-
-                        <button class="primary-btn" id="next-day">
-                            Next Day <i class="fa-solid fa-arrow-right"></i>
-                        </button>
-                    </div>
-
-                </div>
-
-                <div class="progress-card">
-                    <span class="eyebrow">YOUR JOURNEY</span>
-                    <h3>Overall Progress</h3>
-
-                    <div class="progress-ring" id="progress-ring">
-                        <div>
-                            <strong id="ring-number">0%</strong>
-                            <small>Completed</small>
-                        </div>
-                    </div>
-
-                    <p class="progress-message" id="progress-message">
-                        Your journey starts today!
-                    </p>
-
-                    <div class="progress-line">
-                        <div><span>Completed tasks</span><strong id="side-tasks">0</strong></div>
-                        <div class="line"><span id="progress-bar"></span></div>
-                    </div>
-
-                    <div class="goal-box">
-                        <i class="fa-solid fa-bullseye"></i>
-                        <div>
-                            <strong>30-Day Goal</strong>
-                            <small>Build your cybersecurity foundation.</small>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="roadmap-tip">
-                <i class="fa-solid fa-lightbulb"></i>
-                <div>
-                    <strong>Learning tip</strong>
-                    <p>Understand the concepts first, then practise them in a safe lab.</p>
-                </div>
-            </div>
-
-        </section>
-
-
-        <!-- LEARNING TRACKS PAGE -->
-        <section class="page-view" id="page-tracks">
-
-            <div class="section-heading">
-                <div>
-                    <span class="eyebrow">BUILD YOUR SKILLS</span>
-                    <h2>Explore Learning Tracks</h2>
-                    <p>Choose a learning area and develop your technical knowledge.</p>
-                </div>
-            </div>
-
-            <div class="track-grid">
-
-                <div class="track-card">
-                    <div class="track-icon purple"><i class="fa-brands fa-linux"></i></div>
-                    <h3>Linux Fundamentals</h3>
-                    <p>Commands, permissions, users and system administration.</p>
-                    <span>Days 1–5</span>
-                </div>
-
-                <div class="track-card">
-                    <div class="track-icon blue"><i class="fa-solid fa-network-wired"></i></div>
-                    <h3>Networking</h3>
-                    <p>TCP/IP, DNS, ports, protocols and network security.</p>
-                    <span>Days 6–10</span>
-                </div>
-
-                <div class="track-card">
-                    <div class="track-icon green"><i class="fa-brands fa-python"></i></div>
-                    <h3>Python for Security</h3>
-                    <p>Programming basics and security automation.</p>
-                    <span>Days 11–15</span>
-                </div>
-
-                <div class="track-card">
-                    <div class="track-icon orange"><i class="fa-solid fa-bug"></i></div>
-                    <h3>Ethical Hacking</h3>
-                    <p>Security testing and vulnerabilities in authorized labs.</p>
-                    <span>Days 16–20</span>
-                </div>
-
-                <div class="track-card">
-                    <div class="track-icon pink"><i class="fa-solid fa-eye"></i></div>
-                    <h3>SOC & Blue Team</h3>
-                    <p>Log analysis, threat detection and incident response.</p>
-                    <span>Days 21–25</span>
-                </div>
-
-                <div class="track-card">
-                    <div class="track-icon cyan"><i class="fa-solid fa-cloud"></i></div>
-                    <h3>Cloud Security</h3>
-                    <p>Cloud concepts, IAM and cloud protection.</p>
-                    <span>Days 26–30</span>
-                </div>
-
-            </div>
-
-            <div class="roadmap-tip">
-                <i class="fa-solid fa-compass"></i>
-                <div>
-                    <strong>Recommended learning order</strong>
-                    <p>Start with Linux and networking before moving to ethical hacking and SOC.</p>
-                </div>
-            </div>
-
-        </section>
-
-
-        <!-- RESOURCES PAGE -->
-        <section class="page-view" id="page-resources">
-
-            <div class="section-heading">
-                <div>
-                    <span class="eyebrow">LEARNING LIBRARY</span>
-                    <h2>Cybersecurity Resources</h2>
-                    <p>Explore trusted platforms to practise and improve your skills.</p>
-                </div>
-            </div>
-
-            <div class="resource-grid">
-
-                <a href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                    <i class="fa-solid fa-flag"></i>
-                    <div><strong>TryHackMe</strong><small>Interactive cybersecurity labs</small></div>
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-                <a href="https://overthewire.org/wargames/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                    <i class="fa-solid fa-terminal"></i>
-                    <div><strong>OverTheWire</strong><small>Linux and security challenges</small></div>
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-                <a href="https://www.kali.org/docs/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                    <i class="fa-brands fa-linux"></i>
-                    <div><strong>Kali Linux Docs</strong><small>Official documentation</small></div>
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-                <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <div><strong>OWASP Top 10</strong><small>Web application security</small></div>
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-                <a href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                    <i class="fa-solid fa-network-wired"></i>
-                    <div><strong>Cisco Networking Academy</strong><small>Networking and cybersecurity courses</small></div>
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-                <a href="https://portswigger.net/web-security" target="_blank" rel="noopener noreferrer" class="resource-card">
-                    <i class="fa-solid fa-globe"></i>
-                    <div><strong>PortSwigger Academy</strong><small>Free web security training labs</small></div>
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- MY PROGRESS PAGE -->
-        <section class="page-view" id="page-progress">
-
-            <div class="section-heading">
-                <div>
-                    <span class="eyebrow">YOUR ACHIEVEMENTS</span>
-                    <h2>My Learning Progress</h2>
-                    <p>Track your completed tasks and see how far you have come.</p>
-                </div>
-            </div>
-
-            <div class="stats">
-                <div class="stat-card">
-                    <div class="stat-icon purple"><i class="fa-solid fa-calendar-day"></i></div>
-                    <div><small>Current Day</small><h3 id="progress-current-day">Day 1 / 30</h3></div>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-icon green"><i class="fa-solid fa-check"></i></div>
-                    <div><small>Tasks Completed</small><h3 id="progress-completed">0</h3></div>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-icon blue"><i class="fa-solid fa-chart-pie"></i></div>
-                    <div><small>Overall Progress</small><h3 id="progress-total">0%</h3></div>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-icon orange"><i class="fa-solid fa-fire"></i></div>
-                    <div><small>Learning Streak</small><h3 id="progress-streak">0 days</h3></div>
-                </div>
-            </div>
-
-            <div class="progress-card full-progress">
-                <span class="eyebrow">30-DAY LEARNING GOAL</span>
-                <h3>Your cybersecurity journey</h3>
-
-                <div class="progress-ring" id="progress-ring-secondary">
-                    <div>
-                        <strong id="progress-ring-secondary-number">0%</strong>
-                        <small>Completed</small>
-                    </div>
-                </div>
-
-                <div class="progress-line">
-                    <div><span>Overall task completion</span><strong id="progress-secondary-tasks">0</strong></div>
-                    <div class="line"><span id="progress-secondary-bar"></span></div>
-                </div>
-
-                <p class="progress-message" id="progress-secondary-message">
-                    Every completed task brings you closer to your goal.
-                </p>
-            </div>
-
-            <div class="roadmap-tip">
-                <i class="fa-solid fa-trophy"></i>
-                <div>
-                    <strong>Keep going!</strong>
-                    <p>Consistency is more important than speed. Complete a little every day.</p>
-                </div>
-            </div>
-
-        </section>
-
-
-        <footer>
-            <span>© 2026 CyberPath Student Platform</span>
-            <span>Learn • Practice • Grow</span>
-        </footer>
-
-    </main>
-
+    </div>
+</section>
+
+<!-- TRACKS -->
+<section class="page" id="tracks">
+    <div class="page-intro">
+        <span class="overline">EXPLORE YOUR POTENTIAL</span>
+        <h2>Choose your skill domain</h2>
+        <p>Explore different cybersecurity fields and discover what interests you.</p>
+    </div>
+
+    <div class="track-grid">
+        <div class="track-card"><div class="track-icon violet"><i class="fa-brands fa-linux"></i></div><span class="track-number">01 / FOUNDATION</span><h3>Linux Administration</h3><p>Master commands, permissions, users and system management.</p><button onclick="openTrack(1)">Explore track <i class="fa-solid fa-arrow-right"></i></button></div>
+        <div class="track-card"><div class="track-icon cyan"><i class="fa-solid fa-network-wired"></i></div><span class="track-number">02 / NETWORKS</span><h3>Network Security</h3><p>Learn protocols, IP addressing, ports and network protection.</p><button onclick="openTrack(2)">Explore track <i class="fa-solid fa-arrow-right"></i></button></div>
+        <div class="track-card"><div class="track-icon green"><i class="fa-brands fa-python"></i></div><span class="track-number">03 / CODING</span><h3>Python Security</h3><p>Develop programming and automation skills for security.</p><button onclick="openTrack(3)">Explore track <i class="fa-solid fa-arrow-right"></i></button></div>
+        <div class="track-card"><div class="track-icon orange"><i class="fa-solid fa-bug"></i></div><span class="track-number">04 / OFFENSIVE</span><h3>Ethical Hacking</h3><p>Understand security testing and vulnerability assessment in authorized labs.</p><button onclick="openTrack(4)">Explore track <i class="fa-solid fa-arrow-right"></i></button></div>
+        <div class="track-card"><div class="track-icon pink"><i class="fa-solid fa-eye"></i></div><span class="track-number">05 / DEFENSIVE</span><h3>SOC Analyst</h3><p>Explore monitoring, SIEM, log analysis and incident response.</p><button onclick="openTrack(5)">Explore track <i class="fa-solid fa-arrow-right"></i></button></div>
+        <div class="track-card"><div class="track-icon blue"><i class="fa-solid fa-cloud"></i></div><span class="track-number">06 / CLOUD</span><h3>Cloud Security</h3><p>Understand cloud infrastructure, IAM and data protection.</p><button onclick="openTrack(6)">Explore track <i class="fa-solid fa-arrow-right"></i></button></div>
+    </div>
+</section>
+
+<!-- RESOURCES -->
+<section class="page" id="resources">
+    <div class="page-intro">
+        <span class="overline">YOUR KNOWLEDGE LIBRARY</span>
+        <h2>Resource Vault</h2>
+        <p>Quality learning platforms to take your skills beyond theory.</p>
+    </div>
+
+    <div class="resource-grid">
+        <a href="https://tryhackme.com/" target="_blank" rel="noopener" class="resource-card"><div class="resource-icon violet"><i class="fa-solid fa-flag"></i></div><div><h3>TryHackMe</h3><p>Beginner-friendly security labs</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="https://overthewire.org/wargames/" target="_blank" rel="noopener" class="resource-card"><div class="resource-icon cyan"><i class="fa-solid fa-terminal"></i></div><div><h3>OverTheWire</h3><p>Linux and security challenges</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener" class="resource-card"><div class="resource-icon green"><i class="fa-solid fa-shield"></i></div><div><h3>OWASP Top 10</h3><p>Web application security</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="https://portswigger.net/web-security" target="_blank" rel="noopener" class="resource-card"><div class="resource-icon orange"><i class="fa-solid fa-globe"></i></div><div><h3>PortSwigger Academy</h3><p>Practical web security training</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="https://www.kali.org/docs/" target="_blank" rel="noopener" class="resource-card"><div class="resource-icon blue"><i class="fa-brands fa-linux"></i></div><div><h3>Kali Linux Docs</h3><p>Official tool documentation</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="https://www.netacad.com/" target="_blank" rel="noopener" class="resource-card"><div class="resource-icon pink"><i class="fa-solid fa-network-wired"></i></div><div><h3>Cisco Academy</h3><p>Networking and security learning</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+</section>
+
+<!-- PROGRESS -->
+<section class="page" id="progress">
+    <div class="page-intro">
+        <span class="overline">YOUR ACHIEVEMENTS</span>
+        <h2>Learning Analytics</h2>
+        <p>Every completed task is progress worth celebrating.</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-top"><span>CURRENT DAY</span><i class="fa-regular fa-calendar"></i></div><h2 id="progress-current-day">1 / 30</h2></div>
+        <div class="stat-card"><div class="stat-top"><span>TASKS DONE</span><i class="fa-solid fa-check"></i></div><h2 id="progress-completed">0</h2></div>
+        <div class="stat-card"><div class="stat-top"><span>COMPLETION</span><i class="fa-solid fa-chart-pie"></i></div><h2 id="progress-total">0%</h2></div>
+        <div class="stat-card"><div class="stat-top"><span>STREAK</span><i class="fa-solid fa-fire"></i></div><h2 id="progress-streak">0</h2></div>
+    </div>
+
+    <div class="analytics-panel">
+        <span class="overline">30-DAY CHALLENGE</span>
+        <h3>Your learning journey</h3>
+        <div class="analytics-ring" id="progress-ring-secondary"><div><strong id="progress-ring-secondary-number">0%</strong><small>Completed</small></div></div>
+        <p id="progress-secondary-message">Your next achievement is waiting.</p>
+        <div class="mini-bar"><div id="progress-secondary-bar"></div></div>
+        <strong id="progress-secondary-tasks">0 / 120 tasks</strong>
+    </div>
+</section>
+
+<footer><span>CYBERPATH © 2026</span><span>LEARN • PRACTISE • PROTECT</span></footer>
+
+</main>
+</div>
+
+<div class="modal-overlay" id="track-modal">
+    <div class="modal">
+        <button class="modal-close" onclick="closeTrack()"><i class="fa-solid fa-xmark"></i></button>
+        <div class="track-icon violet"><i class="fa-solid fa-graduation-cap"></i></div>
+        <span class="overline">LEARNING TRACK</span>
+        <h2 id="modal-title">Linux Administration</h2>
+        <p id="modal-description"></p>
+        <h3>What you will explore</h3>
+        <ul id="modal-topics"></ul>
+        <button class="btn-primary" onclick="showPage('roadmap');closeTrack()">Start roadmap <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
 </div>
 
 <script src="script.js"></script>
