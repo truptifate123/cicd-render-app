@@ -116,3 +116,6 @@ function updateProgressPage() {
 
 // Initial page
 showPage("dashboard");
+taskList.addEventListener("change", updateProgressPage);
+previousButton.addEventListener("click", updateProgressPage);
+nextButton.addEventListener("click", updateProgressPage);
